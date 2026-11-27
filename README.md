@@ -4,7 +4,6 @@ Equatia is a mathematical calculator application designed to make mathematical c
 The project combines mathematical computation with visual representation, helping users understand not only the final answer but also the mathematical behaviour behind it.
 ---
 ✨ Key Features
-
 1. Scientific Calculator
 - Basic arithmetic operations.
 - Trigonometric functions.
