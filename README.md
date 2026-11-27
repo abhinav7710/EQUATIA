@@ -138,7 +138,6 @@ Development Context: Hackathon Project
 
 Programming Language: C
 
-Developer: Abhinav Kumar Sharma
 
 ---
 
