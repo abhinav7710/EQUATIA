@@ -87,7 +87,6 @@ Potential improvements for future versions include:
 - Multiple functions on the same graph.
 - Derivative and integral visualization.
 - Step-by-step calculation explanations.
-- 2D and 3D graph plotting.
 - Mathematical equation solving.
 - Graph intersection detection.
 - Dark and light themes.
@@ -111,7 +110,8 @@ Working on Equatia provides practical exposure to:
 
 Project Information
 Project Name: Equatia
-team members- Abhinav Kumar Sharma and Manas Singh Shekhawat
+by-Team Equatia
+team members- Abhinav Kumar Sharma, Manas Singh Shekhawat and Raj Deep
 project made under the guidance of Professor Banti sir.
 Category: Scientific Computing / Mathematics / Educational Software
 Development Context: Hackathon Project
