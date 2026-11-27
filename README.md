@@ -3,7 +3,7 @@ A Mathematical Calculator & Graphing Application
 Equatia is a mathematical calculator application designed to make mathematical calculations, function analysis, and graphical representation easier and more intuitive.
 The project combines mathematical computation with visual representation, helping users understand not only the final answer but also the mathematical behaviour behind it.
 ---
-✨ Key Features
+Key Features
 1. Scientific Calculator
 - Basic arithmetic operations.
 - Trigonometric functions.
@@ -39,10 +39,7 @@ Depending on the implementation, numerical integration methods can approximate t
 - X-Y coordinate representation.
 - Identify points on mathematical graphs.
 - Understand the relationship between coordinates and plotted functions.
-
----
-
-🧮 Mathematical Concepts
+Mathematical Concepts
 
 Equatia brings several important mathematical concepts together:
 
@@ -54,10 +51,7 @@ Coordinate Geometry| Analyze points and graphs
 Differentiation| Understand slope and rate of change
 Integration| Calculate accumulated area
 Function Analysis| Study mathematical behaviour
-
----
-
-🛠️ Technology Stack
+Technology Stack
 
 - Programming Language: C
 - Application Type: Mathematical calculator and graphing application
@@ -65,10 +59,7 @@ Function Analysis| Study mathematical behaviour
 - Mathematical Processing: Expression evaluation and mathematical computations
 
 The original hackathon development was restricted to the C programming language.
-
----
-
-🎯 Project Objectives
+Project Objectives
 
 1. Make mathematical calculations easier and more accessible.
 2. Combine numerical calculations with graphical representations.
@@ -76,10 +67,7 @@ The original hackathon development was restricted to the C programming language.
 4. Explore the relationship between mathematical equations and their graphs.
 5. Demonstrate the practical application of programming in mathematics.
 
----
-
-⚠️ Limitations
-
+Limitations
 Some limitations to consider:
 
 - Not every mathematically valid expression is necessarily supported by the expression parser.
@@ -89,9 +77,7 @@ Some limitations to consider:
 - Extremely large or complex expressions may affect calculation performance.
 - Graph accuracy depends on the selected sampling interval and plotting resolution.
 
----
-
-🚀 Future Improvements
+Future Improvements
 
 Potential improvements for future versions include:
 
@@ -111,7 +97,7 @@ Potential improvements for future versions include:
 
 ---
 
-📚 Learning Outcomes
+Learning Outcomes
 
 Working on Equatia provides practical exposure to:
 
@@ -123,25 +109,14 @@ Working on Equatia provides practical exposure to:
 - Graphical representation of mathematical functions.
 - Problem-solving and software development.
 
----
-
-👨‍💻 Project Information
-
+Project Information
 Project Name: Equatia
-team members- abhinav kumar sharma, manas singh shekhawat and rajdeep
+team members- Abhinav Kumar Sharma and Manas Singh Shekhawat
 project made under the guidance of Professor Banti sir.
-
 Category: Scientific Computing / Mathematics / Educational Software
-
 Development Context: Hackathon Project
-
 Programming Language: C
-
-
----
-
-🤝 Contributions
-
+Contributions
 Suggestions, improvements, and contributions are welcome.
 
 If you find a bug or have an idea for improving Equatia, feel free to open an issue or submit a pull request.
