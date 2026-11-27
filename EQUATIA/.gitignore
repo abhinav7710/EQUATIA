@@ -1,0 +1,8 @@
+*.o
+equatia
+equatia.exe
+tests/test_expr
+tests/test_numeric
+tools/fontgen
+equatia_session.eqt
+equatia_*.png

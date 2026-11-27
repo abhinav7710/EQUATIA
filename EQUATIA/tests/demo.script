@@ -1,0 +1,7 @@
+size 1400 860
+preset 6
+wait 0.5
+shot demo_spirograph.png
+rows y=x^2-4 || y=sin(x) || x^2+y^2=9
+wait 0.5
+shot demo_rows.png
